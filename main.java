@@ -47,7 +47,6 @@ public class Main extends JavaPlugin implements Listener {
 
         int score = lines.length;
         for (String line : lines) {
-           
             String formattedLine = PlaceholderAPI.setPlaceholders(player, line);
             Score scoreLine = obj.getScore(ChatColor.translateAlternateColorCodes('&', formattedLine));
             scoreLine.setScore(score);

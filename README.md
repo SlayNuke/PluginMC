@@ -1,4 +1,4 @@
-# KernelDashboard - Plugin na Statystyki Serwerowe
+# d1dh1d88hx81j1cjh18chj1Dashboard - Plugin na Statystyki Serwerowe
 
 Prosty i wydajny plugin na Scoreboard (tablicę po bocznej stronie ekranu) dla serwerów Minecraft (Spigot/Paper). Plugin wyświetla kluczowe informacje o graczu w czasie rzeczywistym.
 

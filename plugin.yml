@@ -1,5 +1,5 @@
-name: KernelDashboard
+name: d1dh1d88hx81j1cjh18chj1Dashboard
 version: 1.0
-main: pl.twojserwer.dashboard.Main
+main: pl.test.dashboard.Main
 api-version: 1.20
 depend: [PlaceholderAPI]
