@@ -1,0 +1,5 @@
+name: KernelDashboard
+version: 1.0
+main: pl.twojserwer.dashboard.Main
+api-version: 1.20
+depend: [PlaceholderAPI]
